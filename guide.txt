@@ -1,0 +1,19 @@
+SETUP INSTRUCTIONS
+
+Open our terminal and go to this portfolio folder
+
+1. Check if Node and npm are installed:
+   node -v
+   npm -v
+
+2. If not installed, download and install Node.js (LTS) from:
+   https://nodejs.org/
+
+3. In the project folder run:
+   npm install
+
+4. Build the project:
+   npm run build
+
+5. Start the server:
+   npm run dev
