@@ -17,7 +17,7 @@ const Skills = () => {
       category: 'Operational Platforms',
       items: [
         'Notion',
-        'Trello',
+        'Github',
         'Asana',
         'Dashboard Development',
         'Technical Documentation',

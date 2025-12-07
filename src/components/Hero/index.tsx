@@ -26,7 +26,7 @@ const Hero = () => {
         </div>
 
         <p className="text-[12px] sm:text-md text-gray-400 max-w-2xl leading-relaxed px-4">
-          Leading distributed teams across the UK and Nigeria, specializing in
+          Leading distributed teams across the UK, US, and Nigeria, specializing in
           building scalable systems, mentoring talent, and driving compliance
           across sustainable carbon supply chains.
         </p>

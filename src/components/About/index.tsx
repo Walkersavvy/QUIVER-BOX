@@ -11,16 +11,21 @@ const About = () => {
         <div className="flex flex-col items-center gap-2 sm:gap-4">
           <div className="flex flex-col gap-3">
             <p className="text-sm sm:text-lg text-center text-gray-300 leading-relaxed sm:px-4">
-              I&apos;m Collins Uchenna, a Project Manager and Digital
-              Operational Strategist leading distributed teams across the UK and
-              Nigeria. I specialize in building scalable systems, mentoring
-              talent, and driving compliance across sustainable carbon supply
-              chains.
+              I&apos;m Collins Uchenna, a Project Manager and Digital Operational Strategist with a proven Track
+               record of successfully leading distributed teams across the UK, US and Nigeria. i Specialize in designing
+               and building scalable systems, Now Shifting my focus to DevOps, I am actively transforming my technical and 
+               strategic skills into Full-Stack DevOps Capabilities, emphasizing Infrastrature as Code (IaC) and Continuous 
+                Integration/Continuous Deployment (CI/CD), and DevSecOps principiles to accelerate value delivery and maintain
+                operational excellence
+              
+              
+              
+              .
             </p>
 
             <p className="text-md sm:text-lg text-center text-gray-300 leading-relaxed sm:px-4">
               With expertise in agile project management, operational dashboard
-              development, and technical documentation, I bridge the gap between
+              development, and technical documentation On Github, I bridge the gap between
               operational strategy and technical precision to deliver impactful
               results.
             </p>

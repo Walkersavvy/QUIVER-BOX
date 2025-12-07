@@ -1,4 +1,30 @@
 # React + TypeScript + Vite
+This portfolio project represents my first steps into coding and DevOps. As a beginner, I wanted to challenge myself by building something practical and personal for myself,  a portfolio site that showcases my learning journey and technical growth.
+
+ Tech Stack
+React + TypeScript + Vite → Fast development setup with hot module replacement (HMR)
+
+ESLint → Helps me learn clean coding practices by catching mistakes early
+
+GitHub Pages → Used to deploy my site and share it live with the world
+
+ My Journey
+I started with basic HTML and CSS, then moved into React to understand component-based development.
+
+I chose Vite because it’s beginner-friendly and lightweight, making it easier to experiment without heavy configuration.
+
+Learning TypeScript helped me think more carefully about data types and structure, which is important for DevOps and scalable projects.
+
+I integrated linting tools to practice writing cleaner, more consistent code.
+
+ DevOps Mindset
+Even as a beginner, I wanted to apply DevOps principles:
+
+Version Control → Using Git and GitHub to track changes and collaborate.
+
+Automation → Scripts like npm run lint help enforce standards automatically.
+
+Deployment → Hosting on GitHub Pages taught me how code moves from local development to production.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
